@@ -1,0 +1,60 @@
+qid	doc_id	grade	title	year
+q01	17001	2	Inside Out	2015
+q02	17098	2	Finding Dory	2016
+q02	14255	1	Finding Nemo	2003
+q02	16269	1	Finding Nemo 3D	2012
+q03	15316	2	Ratatouille	2007
+q04	17354	2	Coco	2017
+q04	16878	1	The Book of Life	2014
+q05	15855	2	Inception	2010
+q06	16886	2	Interstellar	2014
+q07	17014	2	The Martian	2015
+q07	16886	1	Interstellar	2014
+q08	16531	2	Gravity	2013
+q09	16517	2	Frozen	2013
+q10	15411	2	The Dark Knight	2008
+q10	14600	1	Batman Begins	2005
+q10	16238	1	Dark Knight Rises, TheThe Dark Knight Rises	2012
+q10	21192	1	The Dark Knight Rises	2012
+q11	17233	2	Guardians of the Galaxy Vol. 2	2017
+q11	16833	1	Guardians of the Galaxy	2014
+q12	16915	2	Paddington	2015
+q12	21415	2	Paddington	2014
+q12	21574	1	Paddington 2	2017
+q13	17052	2	Zootopia	2016
+q14	16064	2	Kung Fu Panda 2	2011
+q14	17038	2	Kung Fu Panda 3	2016
+q14	15467	1	Kung Fu Panda	2008
+q15	15762	2	Up	2009
+q16	15554	2	WALL-E	2008
+q17	16621	2	Now You See Me	2013
+q17	17097	2	Now You See Me 2	2016
+q18	16858	2	The Maze Runner	2014
+q19	15845	2	Harry Potter and the Deathly Hallows: Part 1	2010
+q19	16040	2	Harry Potter and the Deathly Hallows: Part 2	2011
+q19	21034	2	Harry Potter and the Deathly Hallows: Part I	2010
+q19	21095	2	Harry Potter and the Deathly Hallows: Part II	2011
+q19	14063	1	Harry Potter and the Chamber of Secrets	2002
+q19	15648	1	Harry Potter and the Half-Blood Prince	2009
+q20	15815	2	Despicable Me	2010
+q20	16491	1	Despicable Me 2	2013
+q20	17267	1	Despicable Me 3	2017
+q21	15850	2	How to Train Your Dragon	2010
+q21	16808	2	How to Train Your Dragon 2	2014
+q22	16987	2	Mad Max: Fury Road	2015
+q23	15935	2	The Social Network	2010
+q24	16875	2	Whiplash	2014
+q25	15932	2	Shutter Island	2010
+q26	16301	2	The Hunger Games	2012
+q26	16556	2	Catching Fire, The Hunger Games:The Hunger Games: Catching Fire	2013
+q26	16896	1	The Hunger Games: Mockingjay – Part 1	2014
+q27	17273	2	Spider-Man: Homecoming	2017
+q27	17083	1	Captain America: Civil War	2016
+q28	16771	2	Captain America: The Winter Soldier	2014
+q28	17083	2	Captain America: Civil War	2016
+q28	15992	1	Captain America: The First Avenger	2011
+q29	15737	2	Sherlock Holmes	2009
+q29	16112	2	Sherlock Holmes: A Game of Shadows	2011
+q30	16820	2	Dawn of the Planet of the Apes	2014
+q30	17274	2	War for the Planet of the Apes	2017
+q30	16104	1	Rise of the Planet of the Apes	2011
