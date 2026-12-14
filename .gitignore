@@ -6,3 +6,4 @@ __pycache__/
 /data/wiki_movie_plots_deduped.csv
 /wiki_movie_plots_deduped.csv
 /results/0*.json
+ruff.toml
